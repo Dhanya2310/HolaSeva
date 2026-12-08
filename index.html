@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HolaSeva | Farm Machinery and Services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <a class="logo" href="#home">🌾 HolaSeva</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#providers">Providers</a>
+      <a href="#compare">Compare</a>
+      <a href="#demand">Group Demand</a>
+      <a class="btn small" href="#book">Book Now</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Farm machinery, when your field needs it</h1>
+    <p>Find, compare and book tractors, harvesters, sprayers and drones near your village.</p>
+    <form class="search" action="#providers">
+      <input type="text" aria-label="Village or PIN code" placeholder="Village or PIN code">
+      <select aria-label="Service">
+        <option>Land preparation</option>
+        <option>Sowing</option>
+        <option>Spraying</option>
+        <option>Harvesting</option>
+        <option>Post-harvest</option>
+        <option>Drone services</option>
+      </select>
+      <input type="date" aria-label="Date needed">
+      <button class="btn" type="submit">Search</button>
+    </form>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <article class="card service"><span>🚜</span><h3>Tractor Operations</h3><p>Haulage and attachments with an operator.</p></article>
+      <article class="card service"><span>🌱</span><h3>Land Preparation</h3><p>Ploughing, tilling and levelling.</p></article>
+      <article class="card service"><span>🌾</span><h3>Sowing</h3><p>Seed drills and transplanters.</p></article>
+      <article class="card service"><span>💧</span><h3>Spraying</h3><p>Boom and power sprayers.</p></article>
+      <article class="card service"><span>⚙️</span><h3>Harvesting</h3><p>Combine harvesters and reapers.</p></article>
+      <article class="card service"><span>📦</span><h3>Post-Harvest</h3><p>Threshing, baling and transport.</p></article>
+      <article class="card service"><span>🛸</span><h3>Drone Services</h3><p>Aerial spraying and crop monitoring.</p></article>
+    </div>
+  </section>
+
+  <section id="providers" class="alt">
+    <h2>Providers Near You</h2>
+    <p class="note">Sample data for demonstration</p>
+
+    <!-- CSS-only filter -->
+    <input type="radio" name="filter" id="f-all" checked>
+    <label for="f-all">All</label>
+    <input type="radio" name="filter" id="f-tractor">
+    <label for="f-tractor">Tractor</label>
+    <input type="radio" name="filter" id="f-harvest">
+    <label for="f-harvest">Harvester</label>
+    <input type="radio" name="filter" id="f-drone">
+    <label for="f-drone">Drone</label>
+
+    <div class="grid list">
+      <article class="card tractor">
+        <span class="badge ok">Available today</span>
+        <h3>Provider A</h3>
+        <p>Tractor + Rotavator</p>
+        <p>📍 3 km · ⭐ 4.7</p>
+        <p class="price">₹900 / hour</p>
+        <a class="btn" href="#book">Request</a>
+      </article>
+      <article class="card harvest">
+        <span class="badge wait">From 12 Dec</span>
+        <h3>Provider B</h3>
+        <p>Combine Harvester</p>
+        <p>📍 8 km · ⭐ 4.5</p>
+        <p class="price">₹2,400 / hour</p>
+        <a class="btn" href="#book">Request</a>
+      </article>
+      <article class="card drone">
+        <span class="badge ok">Available today</span>
+        <h3>Provider C</h3>
+        <p>Agri Drone Spraying</p>
+        <p>📍 12 km · ⭐ 4.8</p>
+        <p class="price">₹500 / acre</p>
+        <a class="btn" href="#book">Request</a>
+      </article>
+      <article class="card tractor">
+        <span class="badge wait">From 10 Dec</span>
+        <h3>Provider D</h3>
+        <p>Tractor + Seed Drill</p>
+        <p>📍 5 km · ⭐ 4.3</p>
+        <p class="price">₹850 / hour</p>
+        <a class="btn" href="#book">Request</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="compare">
+    <h2>Compare Tractor Providers</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Feature</th><th>Provider A</th><th>Provider D</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Equipment</td><td>Rotavator</td><td>Seed Drill</td></tr>
+          <tr><td>Rate per hour</td><td>₹900</td><td>₹850</td></tr>
+          <tr><td>Distance</td><td>3 km</td><td>5 km</td></tr>
+          <tr><td>Rating</td><td>4.7</td><td>4.3</td></tr>
+          <tr><td>Earliest date</td><td>8 Dec</td><td>10 Dec</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="demand" class="alt">
+    <h2>Village Group Demand</h2>
+    <p class="note">Join nearby farmers so one machine visit serves many fields.</p>
+    <div class="grid">
+      <article class="card">
+        <h3>Paddy Harvesting · Village 1</h3>
+        <p>14 of 20 acres pooled</p>
+        <progress value="14" max="20">70%</progress>
+        <a class="btn" href="#book">Join Group</a>
+      </article>
+      <article class="card">
+        <h3>Drone Spraying · Village 2</h3>
+        <p>9 of 25 acres pooled</p>
+        <progress value="9" max="25">36%</progress>
+        <a class="btn" href="#book">Join Group</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="book">
+    <h2>Request a Service</h2>
+    <form class="card form">
+      <label>Farmer name <input type="text" required></label>
+      <label>Mobile number <input type="tel" pattern="[0-9]{10}" placeholder="10 digits" required></label>
+      <label>Village <input type="text" required></label>
+      <label>Service
+        <select>
+          <option>Tractor operations</option>
+          <option>Land preparation</option>
+          <option>Sowing</option>
+          <option>Spraying</option>
+          <option>Harvesting</option>
+          <option>Post-harvest</option>
+          <option>Drone services</option>
+        </select>
+      </label>
+      <label>Land area (acres) <input type="number" min="0.5" step="0.5" required></label>
+      <label>Preferred date <input type="date" required></label>
+      <button class="btn" type="submit">Submit Request</button>
+    </form>
+  </section>
+
+  <section class="cta">
+    <h2>Own a machine or drone?</h2>
+    <p>List your service and receive grouped bookings from nearby villages.</p>
+    <a class="btn light" href="#book">Register as Provider</a>
+  </section>
+
+  <footer>© 2026 HolaSeva · Prototype</footer>
+
+</body>
+</html>
